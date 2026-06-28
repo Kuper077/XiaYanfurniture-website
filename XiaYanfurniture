@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | ForestHome Furniture</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">🪑</div><span>ForestHome</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="about.html" class="active">About Us</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="contact.html" class="btn-inquire">Get a Quote</a>
+      <button class="mobile-toggle" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- Banner -->
+<section class="page-banner">
+  <div class="container">
+    <h1>About ForestHome</h1>
+    <p>Direct factory export — trusted by 500+ clients worldwide since 2009.</p>
+  </div>
+</section>
+
+<!-- About Detail -->
+<section class="section about-detail">
+  <div class="container">
+    <div class="about-inner">
+      <div class="about-image">🏭</div>
+      <div class="about-content">
+        <div class="section-tag">OUR STORY</div>
+        <h2>15+ Years of Craftsmanship</h2>
+        <p>Founded in 2009 in Foshan, Guangdong, ForestHome Furniture has grown from a small workshop into a modern 20,000 m² manufacturing facility employing over 200 skilled craftsmen.</p>
+        <p>We specialize in designing and producing mid-to-high-end home furniture for global markets. Our products are exported to Europe, North America, Australia, the Middle East, and Southeast Asia.</p>
+        <p>We believe in direct factory-to-client relationships — no middlemen, no unnecessary markups, just honest pricing and reliable quality.</p>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon">🏭</div>
+        <div class="stat-num">20,000</div>
+        <div class="stat-label">m² Factory Area</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">👷</div>
+        <div class="stat-num">200+</div>
+        <div class="stat-label">Skilled Workers</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">🌍</div>
+        <div class="stat-num">50+</div>
+        <div class="stat-label">Countries Exported</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">📦</div>
+        <div class="stat-num">500+</div>
+        <div class="stat-label">Clients Worldwide</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Certifications -->
+<section class="section" style="background:var(--bg);">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">CERTIFICATIONS</div>
+      <h2>Quality You Can Trust</h2>
+      <p>Our products and factory meet international standards required by major import markets.</p>
+    </div>
+    <div class="cert-grid">
+      <div class="cert-card">
+        <div class="cert-icon">🏅</div>
+        <h4>ISO 9001</h4>
+        <p>Quality Management System certified</p>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">🌿</div>
+        <h4>FSC Certified</h4>
+        <p>Sustainably sourced wood materials</p>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">🔥</div>
+        <h4>CA TB117</h4>
+        <p>US fire safety standard compliant</p>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">🧪</div>
+        <h4>SGS Tested</h4>
+        <p>Third-party quality verification</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Production Process -->
+<section class="section" style="background:var(--white);">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">PRODUCTION</div>
+      <h2>How We Work</h2>
+      <p>Every piece of furniture goes through a strict 6-step process before shipping.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:900px;margin:0 auto;">
+      <div style="text-align:center;padding:24px;">
+        <div style="font-size:40px;margin-bottom:12px;">1️⃣</div>
+        <h4 style="font-size:15px;font-weight:700;color:var(--green-dark);margin-bottom:6px;">Material Selection</h4>
+        <p style="font-size:13px;color:var(--text-light);">Premium solid wood, MDF, and veneers from certified suppliers</p>
+      </div>
+      <div style="text-align:center;padding:24px;">
+        <div style="font-size:40px;margin-bottom:12px;">2️⃣</div>
+        <h4 style="font-size:15px;font-weight:700;color:var(--green-dark);margin-bottom:6px;">Precision Cutting</h4>
+        <p style="font-size:13px;color:var(--text-light);">CNC cutting ensures ±1mm accuracy on every component</p>
+      </div>
+      <div style="text-align:center;padding:24px;">
+        <div style="font-size:40px;margin-bottom:12px;">3️⃣</div>
+        <h4 style="font-size:15px;font-weight:700;color:var(--green-dark);margin-bottom:6px;">Assembly & Sanding</h4>
+        <p style="font-size:13px;color:var(--text-light);">Skilled craftsmen assemble and hand-sand every piece</p>
+      </div>
+      <div style="text-align:center;padding:24px;">
+        <div style="font-size:40px;margin-bottom:12px;">4️⃣</div>
+        <h4 style="font-size:15px;font-weight:700;color:var(--green-dark);margin-bottom:6px;">Finishing & Upholstery</h4>
+        <p style="font-size:13px;color:var(--text-light);">Eco-friendly paint and premium fabric/leather application</p>
+      </div>
+      <div style="text-align:center;padding:24px;">
+        <div style="font-size:40px;margin-bottom:12px;">5️⃣</div>
+        <h4 style="font-size:15px;font-weight:700;color:var(--green-dark);margin-bottom:6px;">QC Inspection</h4>
+        <p style="font-size:13px;color:var(--text-light);">100% inspection before packing — zero defect target</p>
+      </div>
+      <div style="text-align:center;padding:24px;">
+        <div style="font-size:40px;margin-bottom:12px;">6️⃣</div>
+        <h4 style="font-size:15px;font-weight:700;color:var(--green-dark);margin-bottom:6px;">Packing & Shipping</h4>
+        <p style="font-size:13px;color:var(--text-light);">Protective foam + carton + corner guards for safe delivery</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="container">
+    <h2>Visit Our Factory in Foshan</h2>
+    <p>We welcome client visits and third-party inspections. Contact us to schedule a factory tour.</p>
+    <div class="cta-buttons">
+      <a href="contact.html" class="btn-primary">Schedule a Visit</a>
+      <a href="contact.html" class="btn-outline">Download Company Profile</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo" style="color:white;margin-bottom:12px;">
+          <div class="logo-icon">🪑</div><span>ForestHome</span>
+        </div>
+        <p>Professional furniture manufacturer since 2009. Exporting to 50+ countries.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Info</h4>
+        <ul class="footer-contact">
+          <li>📍 Foshan, Guangdong, China</li>
+          <li>📞 +86 138-0000-0000</li>
+          <li>📧 info@foresthomefurniture.com</li>
+          <li>🕐 Mon-Sat: 9:00-18:00 (GMT+8)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2009-2026 ForestHome Furniture. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+function toggleMenu() {
+  const nav = document.querySelector('.nav');
+  nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+}
+</script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | ForestHome Furniture</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">🪑</div><span>ForestHome</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="contact.html" class="btn-inquire">Get a Quote</a>
+      <button class="mobile-toggle" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- Banner -->
+<section class="page-banner">
+  <div class="container">
+    <h1>Contact Us</h1>
+    <p>Get in touch for a free catalog, quotation, or factory visit appointment.</p>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section class="section" style="background:var(--bg);">
+  <div class="container contact-grid">
+
+    <!-- Form -->
+    <div class="contact-form">
+      <h3 style="font-size:20px;font-weight:700;color:var(--green-dark);margin-bottom:24px;">Send Us an Inquiry</h3>
+      <form id="inquiryForm" onsubmit="submitForm(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name <span class="required">*</span></label>
+            <input type="text" name="name" required placeholder="e.g. John Smith">
+          </div>
+          <div class="form-group">
+            <label>Company Name</label>
+            <input type="text" name="company" placeholder="e.g. ABC Furniture Ltd.">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Email <span class="required">*</span></label>
+            <input type="email" name="email" required placeholder="e.g. john@abcfurniture.com">
+          </div>
+          <div class="form-group">
+            <label>WhatsApp / Phone</label>
+            <input type="text" name="phone" placeholder="e.g. +1 234 567 8900">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>I'm Interested In</label>
+            <select name="interest">
+              <option value="">Select a category...</option>
+              <option>Living Room Furniture</option>
+              <option>Bedroom Furniture</option>
+              <option>Dining Room Furniture</option>
+              <option>Outdoor Furniture</option>
+              <option>Office Furniture</option>
+              <option>Full Catalog / All Categories</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Estimated Order Qty</label>
+            <select name="qty">
+              <option value="">Select...</option>
+              <option>Less than 1 container (20GP)</option>
+              <option>1× 20GP Container</option>
+              <option>1× 40HQ Container</option>
+              <option>Multiple Containers</option>
+              <option>Regular / Recurring Orders</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Message / Specific Requirements</label>
+          <textarea name="message" placeholder="Tell us about your target market, preferred styles, or any specific models you're looking for..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%;padding:14px;font-size:16px;cursor:pointer;">Send Inquiry →</button>
+      </form>
+      <div id="formSuccess" style="display:none;margin-top:20px;padding:16px;background:#E8F5E9;border-radius:8px;color:var(--green);font-weight:600;text-align:center;">
+        ✅ Thank you! Your inquiry has been sent. We'll respond within 2 hours on working days.
+      </div>
+    </div>
+
+    <!-- Info -->
+    <div class="contact-info">
+      <h3>Get in Touch Directly</h3>
+
+      <div class="contact-item">
+        <div class="contact-item-icon">📱</div>
+        <div>
+          <h4>WhatsApp (Fastest Response)</h4>
+          <p style="color:var(--green);font-weight:600;">+86 138-0000-0000</p>
+          <p style="font-size:12px;">Available 9:00-22:00 (GMT+8)</p>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-item-icon">📧</div>
+        <div>
+          <h4>Email Us</h4>
+          <p style="color:var(--green);font-weight:600;">info@foresthomefurniture.com</p>
+          <p style="font-size:12px;">Response within 4 hours</p>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-item-icon">📍</div>
+        <div>
+          <h4>Factory Address</h4>
+          <p>No. 88, Foshan Avenue, Chancheng District,<br>Foshan City, Guangdong Province, China</p>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-item-icon">🕐</div>
+        <div>
+          <h4>Working Hours</h4>
+          <p>Monday - Saturday: 9:00 - 18:00 (GMT+8)<br>Sunday: Closed</p>
+        </div>
+      </div>
+
+      <a href="https://wa.me/8613800000000" class="whatsapp-btn" style="text-decoration:none;">
+        📱 Chat on WhatsApp
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" style="background:var(--white);">
+  <div class="container" style="max-width:800px;">
+    <div class="section-header">
+      <div class="section-tag">FAQ</div>
+      <h2>Common Questions</h2>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;">
+      <details style="padding:20px;background:var(--bg);border-radius:10px;cursor:pointer;">
+        <summary style="font-weight:700;font-size:15px;color:var(--green-dark);">What is your minimum order quantity (MOQ)?</summary>
+        <p style="margin-top:12px;font-size:14px;color:var(--text-light);line-height:1.7;">MOQ varies by product. Typically 50-100 pcs per model. We accept mixed models in one container to help you meet MOQ. Contact us to discuss your specific needs.</p>
+      </details>
+      <details style="padding:20px;background:var(--bg);border-radius:10px;cursor:pointer;">
+        <summary style="font-weight:700;font-size:15px;color:var(--green-dark);">Can I customize the furniture design, size or fabric?</summary>
+        <p style="margin-top:12px;font-size:14px;color:var(--text-light);line-height:1.7;">Yes! We offer full OEM/ODM service. You can customize size, material, fabric, color, and even create entirely new designs. Send us your drawings or ideas and we'll make it happen.</p>
+      </details>
+      <details style="padding:20px;background:var(--bg);border-radius:10px;cursor:pointer;">
+        <summary style="font-weight:700;font-size:15px;color:var(--green-dark);">What are your payment terms?</summary>
+        <p style="margin-top:12px;font-size:14px;color:var(--text-light);line-height:1.7;">Typically 30% deposit by T/T before production, 70% balance before shipment. For established clients we can offer more flexible terms. We also accept L/C for qualified buyers.</p>
+      </details>
+      <details style="padding:20px;background:var(--bg);border-radius:10px;cursor:pointer;">
+        <summary style="font-weight:700;font-size:15px;color:var(--green-dark);">How long is the production lead time?</summary>
+        <p style="margin-top:12px;font-size:14px;color:var(--text-light);line-height:1.7;">Standard models: 15-25 days. Custom/OEM orders: 25-40 days. Exact timing depends on order quantity and complexity. We'll give you a clear timeline with your quotation.</p>
+      </details>
+      <details style="padding:20px;background:var(--bg);border-radius:10px;cursor:pointer;">
+        <summary style="font-weight:700;font-size:15px;color:var(--green-dark);">Do you provide samples?</summary>
+        <p style="margin-top:12px;font-size:14px;color:var(--text-light);line-height:1.7;">Yes, we can provide samples. Sample cost is usually refunded when you place a bulk order. Shipping cost is borne by the buyer. Samples take 7-10 days to produce.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo" style="color:white;margin-bottom:12px;">
+          <div class="logo-icon">🪑</div><span>ForestHome</span>
+        </div>
+        <p>Professional furniture manufacturer since 2009. Exporting to 50+ countries.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Info</h4>
+        <ul class="footer-contact">
+          <li>📍 Foshan, Guangdong, China</li>
+          <li>📞 +86 138-0000-0000</li>
+          <li>📧 info@foresthomefurniture.com</li>
+          <li>🕐 Mon-Sat: 9:00-18:00 (GMT+8)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2009-2026 ForestHome Furniture. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+function toggleMenu() {
+  const nav = document.querySelector('.nav');
+  nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+}
+function submitForm(e) {
+  e.preventDefault();
+  document.getElementById('inquiryForm').style.display = 'none';
+  document.getElementById('formSuccess').style.display = 'block';
+}
+</script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ForestHome Furniture | Direct Factory Export</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">🪑</div>
+      <span>ForestHome</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="contact.html" class="btn-inquire">Get a Quote</a>
+      <button class="mobile-toggle" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <h1>Premium Furniture<br><span>Direct From Factory</span></h1>
+      <p>We are a professional furniture manufacturer with 15+ years of export experience. Serving wholesalers, retailers and contract projects worldwide with competitive factory prices and reliable quality.</p>
+      <div class="hero-buttons">
+        <a href="products.html" class="btn-primary">View Products</a>
+        <a href="contact.html" class="btn-outline">Request Catalog</a>
+      </div>
+      <div class="hero-badges">
+        <div class="hero-badge">
+          <div class="hero-badge-num">15+</div>
+          <div class="hero-badge-label">Years Experience</div>
+        </div>
+        <div class="hero-badge">
+          <div class="hero-badge-num">50+</div>
+          <div class="hero-badge-label">Countries Served</div>
+        </div>
+        <div class="hero-badge">
+          <div class="hero-badge-num">500+</div>
+          <div class="hero-badge-label">Clients Worldwide</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image">🛋️</div>
+  </div>
+</section>
+
+<!-- Categories -->
+<section class="section categories">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">PRODUCT CATEGORIES</div>
+      <h2>Explore Our Collections</h2>
+      <p>We manufacture a wide range of home and commercial furniture, all customizable to your market needs.</p>
+    </div>
+    <div class="categories-grid">
+      <a href="products.html?cat=living" class="category-card">
+        <div class="category-img">🛋️</div>
+        <h3>Living Room</h3>
+        <p>Sofas, coffee tables, TV stands</p>
+      </a>
+      <a href="products.html?cat=bedroom" class="category-card">
+        <div class="category-img">🛏️</div>
+        <h3>Bedroom</h3>
+        <p>Beds, wardrobes, nightstands</p>
+      </a>
+      <a href="products.html?cat=dining" class="category-card">
+        <div class="category-img">🪑</div>
+        <h3>Dining Room</h3>
+        <p>Dining tables, chairs, sideboards</p>
+      </a>
+      <a href="products.html?cat=outdoor" class="category-card">
+        <div class="category-img">🌳</div>
+        <h3>Outdoor</h3>
+        <p>Patio sets, lounge chairs, umbrellas</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Products -->
+<section class="section products">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">BEST SELLERS</div>
+      <h2>Featured Products</h2>
+      <p>Our most popular export models, proven in global markets.</p>
+    </div>
+    <div class="products-grid">
+      <!-- Product 1 -->
+      <div class="product-card">
+        <div class="product-img">🛋️
+          <div class="product-badge">BEST SELLER</div>
+        </div>
+        <div class="product-info">
+          <h3>Nordic Fabric Sofa — 3 Seater</h3>
+          <div class="product-specs">
+            <span class="product-spec">W2200×D900×H850mm</span>
+            <span class="product-spec">Solid Wood Frame</span>
+          </div>
+          <div class="product-price">
+            <div>
+              <div class="price-label">EXW Factory Price (MOQ 50 pcs)</div>
+              <div class="price-value">$189</div>
+              <div class="price-note">FCL 40HQ: 108 pcs</div>
+            </div>
+            <a href="product-detail.html" class="btn-inquiry">Inquire</a>
+          </div>
+        </div>
+      </div>
+      <!-- Product 2 -->
+      <div class="product-card">
+        <div class="product-img">🛏️
+          <div class="product-badge">NEW</div>
+        </div>
+        <div class="product-info">
+          <h3>Upholstered Bed with Storage</h3>
+          <div class="product-specs">
+            <span class="product-spec">Queen / King</span>
+            <span class="product-spec">Fabric + Plywood</span>
+          </div>
+          <div class="product-price">
+            <div>
+              <div class="price-label">EXW Factory Price (MOQ 100 pcs)</div>
+              <div class="price-value">$125</div>
+              <div class="price-note">FCL 40HQ: 200 pcs</div>
+            </div>
+            <a href="product-detail.html" class="btn-inquiry">Inquire</a>
+          </div>
+        </div>
+      </div>
+      <!-- Product 3 -->
+      <div class="product-card">
+        <div class="product-img">🪑
+          <div class="product-badge">HOT</div>
+        </div>
+        <div class="product-info">
+          <h3>Solid Wood Dining Table</h3>
+          <div class="product-specs">
+            <span class="product-spec">W1600×D900×H750mm</span>
+            <span class="product-spec">Oak Veneer</span>
+          </div>
+          <div class="product-price">
+            <div>
+              <div class="price-label">EXW Factory Price (MOQ 100 pcs)</div>
+              <div class="price-value">$98</div>
+              <div class="price-note">FCL 40HQ: 270 pcs</div>
+            </div>
+            <a href="product-detail.html" class="btn-inquiry">Inquire</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:40px;">
+      <a href="products.html" class="btn-primary" style="display:inline-block;">View All Products →</a>
+    </div>
+  </div>
+</section>
+
+<!-- About Preview -->
+<section class="section about-preview">
+  <div class="container about-inner">
+    <div class="about-image">🏭</div>
+    <div class="about-content">
+      <div class="section-tag">ABOUT OUR FACTORY</div>
+      <h2>Direct Factory Export<br>Since 2009</h2>
+      <p>Located in Foshan, Guangdong — the furniture capital of China. Our 20,000 m² factory is equipped with advanced production lines and a skilled team of 200+ craftsmen.</p>
+      <div class="about-features">
+        <div class="about-feature">
+          <div class="about-feature-icon">✅</div>
+          <div class="about-feature-text">
+            <strong>Factory Direct Prices</strong>
+            <span>No middlemen, save 30-50% vs trading companies</span>
+          </div>
+        </div>
+        <div class="about-feature">
+          <div class="about-feature-icon">✅</div>
+          <div class="about-feature-text">
+            <strong>Custom OEM/ODM</strong>
+            <span>Full customization: size, material, fabric, finish</span>
+          </div>
+        </div>
+        <div class="about-feature">
+          <div class="about-feature-icon">✅</div>
+          <div class="about-feature-text">
+            <strong>Quality Assurance</strong>
+            <span>100% inspection before loading, 1-3 year warranty</span>
+          </div>
+        </div>
+        <div class="about-feature">
+          <div class="about-feature-icon">✅</div>
+          <div class="about-feature-text">
+            <strong>Fast Shipping</strong>
+            <span>15-30 days production, FOB Shenzhen / Guangzhou</span>
+          </div>
+        </div>
+      </div>
+      <a href="about.html" class="btn-inquire" style="display:inline-block;">Learn More About Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="container">
+    <h2>Ready to Start Your Furniture Business?</h2>
+    <p>Contact us today for a free catalog and competitive quotation. WhatsApp response within 1 hour.</p>
+    <div class="cta-buttons">
+      <a href="contact.html" class="btn-primary">Get Free Catalog</a>
+      <a href="https://wa.me/8613800000000" class="btn-outline">WhatsApp: +86 138-0000-0000</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo" style="color:white;margin-bottom:12px;">
+          <div class="logo-icon">🪑</div>
+          <span>ForestHome</span>
+        </div>
+        <p>Professional furniture manufacturer since 2009. Exporting to 50+ countries. Factory direct prices with full customization support.</p>
+        <div class="footer-social">
+          <a href="#">f</a>
+          <a href="#">in</a>
+          <a href="#">ig</a>
+          <a href="#">yt</a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Product Categories</h4>
+        <ul class="footer-links">
+          <li><a href="products.html?cat=living">Living Room</a></li>
+          <li><a href="products.html?cat=bedroom">Bedroom</a></li>
+          <li><a href="products.html?cat=dining">Dining Room</a></li>
+          <li><a href="products.html?cat=outdoor">Outdoor</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Info</h4>
+        <ul class="footer-contact">
+          <li>📍 Foshan, Guangdong, China</li>
+          <li>📞 +86 138-0000-0000</li>
+          <li>📧 info@foresthomefurniture.com</li>
+          <li>🕐 Mon-Sat: 9:00-18:00 (GMT+8)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2009-2026 ForestHome Furniture. All rights reserved.</span>
+      <div>
+        <a href="#">Privacy Policy</a> · <a href="#">Terms</a> · <a href="#">Shipping</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+function toggleMenu() {
+  const nav = document.querySelector('.nav');
+  nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+}
+</script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nordic Fabric Sofa — 3 Seater | ForestHome</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">🪑</div><span>ForestHome</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="products.html" class="active">Products</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="contact.html" class="btn-inquire">Get a Quote</a>
+      <button class="mobile-toggle" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- Banner -->
+<section class="page-banner" style="padding:40px 0;text-align:left;">
+  <div class="container">
+    <p style="opacity:0.7;font-size:14px;margin-bottom:4px;">← <a href="products.html" style="color:white;">Back to Products</a></p>
+    <h1>Nordic Fabric Sofa — 3 Seater</h1>
+  </div>
+</section>
+
+<!-- Product Detail -->
+<section class="section" style="background:var(--white);">
+  <div class="container product-detail-grid">
+    <div class="product-gallery">🛋️</div>
+    <div class="product-detail-info">
+      <h1>Nordic Fabric Sofa — 3 Seater</h1>
+      <div class="product-detail-price">
+        $189 <span>/ pc (EXW, MOQ 50 pcs)</span>
+      </div>
+
+      <table class="spec-table">
+        <tr><td>Model No.</td><td>FH-SF-301</td></tr>
+        <tr><td>Dimensions</td><td>W2200 × D900 × H850 mm</td></tr>
+        <tr><td>Seat Height</td><td>450 mm</td></tr>
+        <tr><td>Frame Material</td><td>Kiln-dried Solid Wood + Plywood</td></tr>
+        <tr><td>Upholstery</td><td>Premium Linen Fabric (Customizable)</td></tr>
+        <tr><td>Colors Available</td><td>Gray / Beige / Navy / Custom</td></tr>
+        <tr><td>Foam Density</td><td>45kg/m³ High Resilience Foam</td></tr>
+        <tr><td>Leg Material</td><td>Solid Wood / Metal (optional)</td></tr>
+        <tr><td>Packing</td><td>1 pc / CTN, 2400×950×650 mm</td></tr>
+        <tr><td>CBM / pc</td><td>1.48 m³</td></tr>
+        <tr><td>Loading Qty</td><td>40HQ: 108 pcs / 20GP: 48 pcs</td></tr>
+        <tr><td>MOQ</td><td>50 pcs (mixed models acceptable)</td></tr>
+        <tr><td>Production Lead Time</td><td>20-30 days after deposit</td></tr>
+        <tr><td>Warranty</td><td>2 Years</td></tr>
+      </table>
+
+      <div class="inquiry-box">
+        <h3>Interested in this product?</h3>
+        <p>Get a formal quotation with EXW/FOB price, full specs and shipping options. We typically respond within 2 hours on working days.</p>
+        <a href="contact.html?product=FH-SF-301" class="btn-primary" style="display:inline-block;color:var(--green-dark);">Send Inquiry →</a>
+        <a href="https://wa.me/8613800000000?text=Hi,%20I'm%20interested%20in%20model%20FH-SF-301%20Nordic%20Fabric%20Sofa" class="whatsapp-btn" style="margin-left:12px;display:inline-flex;">📱 WhatsApp Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Related Products -->
+<section class="section products" style="background:var(--bg);">
+  <div class="container">
+    <div class="section-header">
+      <h2>Related Products</h2>
+    </div>
+    <div class="products-grid">
+      <div class="product-card">
+        <div class="product-img">🛋️</div>
+        <div class="product-info">
+          <h3>Nordic Fabric Sofa — 2 Seater</h3>
+          <div class="product-specs"><span class="product-spec">1800×900×850mm</span></div>
+          <div class="product-price">
+            <div><div class="price-value">$149</div></div>
+            <a href="product-detail.html" class="btn-inquiry">Inquire</a>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-img">🪑</div>
+        <div class="product-info">
+          <h3>Lounge Armchair — Leather</h3>
+          <div class="product-specs"><span class="product-spec">800×850×1050mm</span></div>
+          <div class="product-price">
+            <div><div class="price-value">$145</div></div>
+            <a href="product-detail.html" class="btn-inquiry">Inquire</a>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-img">📺</div>
+        <div class="product-info">
+          <h3>TV Stand — Modern Minimalist</h3>
+          <div class="product-specs"><span class="product-spec">1800×400×500mm</span></div>
+          <div class="product-price">
+            <div><div class="price-value">$78</div></div>
+            <a href="product-detail.html" class="btn-inquiry">Inquire</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo" style="color:white;margin-bottom:12px;">
+          <div class="logo-icon">🪑</div><span>ForestHome</span>
+        </div>
+        <p>Professional furniture manufacturer since 2009. Exporting to 50+ countries.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Info</h4>
+        <ul class="footer-contact">
+          <li>📍 Foshan, Guangdong, China</li>
+          <li>📞 +86 138-0000-0000</li>
+          <li>📧 info@foresthomefurniture.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2009-2026 ForestHome Furniture. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+function toggleMenu() {
+  const nav = document.querySelector('.nav');
+  nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+}
+</script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | ForestHome Furniture</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">🪑</div>
+      <span>ForestHome</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="products.html" class="active">Products</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="contact.html" class="btn-inquire">Get a Quote</a>
+      <button class="mobile-toggle" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- Banner -->
+<section class="page-banner">
+  <div class="container">
+    <h1>Our Products</h1>
+    <p>Browse our full catalog of factory-direct furniture for global buyers.</p>
+  </div>
+</section>
+
+<!-- Products -->
+<section class="section products">
+  <div class="container">
+    <div class="products-filter">
+      <button class="filter-btn active" onclick="filterProducts('all', this)">All Products</button>
+      <button class="filter-btn" onclick="filterProducts('living', this)">Living Room</button>
+      <button class="filter-btn" onclick="filterProducts('bedroom', this)">Bedroom</button>
+      <button class="filter-btn" onclick="filterProducts('dining', this)">Dining Room</button>
+      <button class="filter-btn" onclick="filterProducts('outdoor', this)">Outdoor</button>
+      <button class="filter-btn" onclick="filterProducts('office', this)">Office</button>
+    </div>
+    <div class="products-grid" id="productsGrid">
+
+      <!-- Living Room -->
+      <div class="product-card" data-cat="living">
+        <div class="product-img">🛋️<div class="product-badge">BEST SELLER</div></div>
+        <div class="product-info">
+          <h3>Nordic Fabric Sofa — 3 Seater</h3>
+          <div class="product-specs">
+            <span class="product-spec">2200×900×850mm</span>
+            <span class="product-spec">Solid Wood + Fabric</span>
+          </div>
+          <div class="product-price">
+            <div><div class="price-label">EXW (MOQ 50 pcs)</div><div class="price-value">$189</div></div>
+            <a href="product-detail.html" class="btn-inquiry">Inquire</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="living">
+        <div class="product-img">🪑<div class="product-badge">HOT</div></div>
+        <div class="product-info">
+          <h3>Lounge Armchair — Leather</h3>
+          <div class="product-specs">
+            <span class="product-spec">800×850×1050mm</span>
+            <span class="product-spec">Genuine Leather</span>
+          </div>
+          <div class="product-price">
+            <div><div class="price-label">EXW (MOQ 100 pcs)</div><div class="price-value">$145</div></div>
+            <a href="product-detail.html" class="btn-inquiry">Inquire</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="living">
+        <div class="product-img">📺</div>
+        <div class="product-info">
+          <h3>TV Stand — Modern Minimalist</h3>
+          <div class="product-specs">
+            <span class="product-spec">1800×400×500mm</span>
+            <span class="product-spec">MDF + Veneer</span>
+          </div>
+          <div class="product-price">
+            <div><div class="price-label">EXW (MOQ 100 pcs)</div><div class="price-value">$78</div></div>
+            <a href="product-detail.html" class="btn-inquiry">Inquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bedroom -->
+      <div class="product-card" data-cat="bedroom">
+        <div class="product-img">🛏️<div class="product-badge">NEW</div></div>
+        <div class="product-info">
+          <h3>Upholstered Bed with Storage</h3>
+          <div class="product-specs">
+            <span class="product-spec">Queen / King</span>
+            <span class="product-spec">Fabric + Plywood</span>
+          </div>
+          <div class="product-price">
+            <div><div class="price-label">EXW (MOQ 100 pcs)</div><div class="price-value">$125</div></div>
+            <a href="product-detail.html" class="btn-inquiry">Inquire</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="bedroom">
+        <div class="product-img">🚪</div>
+        <div class="product-info">
+          <h3>3-Door Wardrobe — Sliding</h3>
+          <div class="product-specs">
+            <span class="product-spec">1800×600×2200mm</span>
+            <span class="product-spec">MDF + Mirror</span>
+          </div>
+          <div class="product-price">
+            <div><div class="price-label">EXW (MOQ 50 pcs)</div><div class="price-value">$210</div></div>
+            <a href="product-detail.html" class="btn-inquiry">Inquire</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="bedroom">
+        <div class="product-img">🛒</div>
+        <div class="product-info">
+          <h3>Nightstand — 2 Drawers</h3>
+          <div class="product-specs">
+            <span class="product-spec">500×400×550mm</span>
+            <span class="product-spec">Solid Wood</span>
+          </div>
+          <div class="product-price">
+            <div><div class="price-label">EXW (MOQ 200 pcs)</div><div class="price-value">$42</div></div>
+            <a href="product-detail.html" class="btn-inquiry">Inquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dining -->
+      <div class="product-card" data-cat="dining">
+        <div class="product-img">🍽️</div>
+        <div class="product-info">
+          <h3>Solid Wood Dining Table</h3>
+          <div class="product-specs">
+            <span class="product-spec">1600×900×750mm</span>
+            <span class="product-spec">Oak Veneer</span>
+          </div>
+          <div class="product-price">
+            <div><div class="price-label">EXW (MOQ 100 pcs)</div><div class="price-value">$98</div></div>
+            <a href="product-detail.html" class="btn-inquiry">Inquire</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="dining">
+        <div class="product-img">🪑</div>
+        <div class="product-info">
+          <h3>Dining Chair — Upholstered</h3>
+          <div class="product-specs">
+            <span class="product-spec">480×520×880mm</span>
+            <span class="product-spec">Fabric + Beech</span>
+          </div>
+          <div class="product-price">
+            <div><div class="price-label">EXW (MOQ 200 pcs)</div><div class="price-value">$35</div></div>
+            <a href="product-detail.html" class="btn-inquiry">Inquire</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="dining">
+        <div class="product-img">🗄️</div>
+        <div class="product-info">
+          <h3>Buffet Sideboard — 4 Doors</h3>
+          <div class="product-specs">
+            <span class="product-spec">1800×450×850mm</span>
+            <span class="product-spec">MDF + Marble Top</span>
+          </div>
+          <div class="product-price">
+            <div><div class="price-label">EXW (MOQ 50 pcs)</div><div class="price-value">$165</div></div>
+            <a href="product-detail.html" class="btn-inquiry">Inquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Outdoor -->
+      <div class="product-card" data-cat="outdoor">
+        <div class="product-img">🌳<div class="product-badge">NEW</div></div>
+        <div class="product-info">
+          <h3>Outdoor Patio Sofa Set — 4 pcs</h3>
+          <div class="product-specs">
+            <span class="product-spec">Rattan + Aluminum</span>
+            <span class="product-spec">Waterproof Cushion</span>
+          </div>
+          <div class="product-price">
+            <div><div class="price-label">EXW (MOQ 20 sets)</div><div class="price-value">$385</div></div>
+            <a href="product-detail.html" class="btn-inquiry">Inquire</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="outdoor">
+        <div class="product-img">☀️</div>
+        <div class="product-info">
+          <h3>Sun Lounger — Adjustable</h3>
+          <div class="product-specs">
+            <span class="product-spec">2000×700×350mm</span>
+            <span class="product-spec">Rattan + UV Fabric</span>
+          </div>
+          <div class="product-price">
+            <div><div class="price-label">EXW (MOQ 100 pcs)</div><div class="price-value">$88</div></div>
+            <a href="product-detail.html" class="btn-inquiry">Inquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Office -->
+      <div class="product-card" data-cat="office">
+        <div class="product-img">💺</div>
+        <div class="product-info">
+          <h3>Ergonomic Office Chair</h3>
+          <div class="product-specs">
+            <span class="product-spec">Mesh + Nylon Base</span>
+            <span class="product-spec">Adjustable Height</span>
+          </div>
+          <div class="product-price">
+            <div><div class="price-label">EXW (MOQ 100 pcs)</div><div class="price-value">$62</div></div>
+            <a href="product-detail.html" class="btn-inquiry">Inquire</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="office">
+        <div class="product-img">🖥️</div>
+        <div class="product-info">
+          <h3>Executive Desk — L Shaped</h3>
+          <div class="product-specs">
+            <span class="product-spec">1600×1400×750mm</span>
+            <span class="product-spec">MDF + Metal Frame</span>
+          </div>
+          <div class="product-price">
+            <div><div class="price-label">EXW (MOQ 50 pcs)</div><div class="price-value">$135</div></div>
+            <a href="product-detail.html" class="btn-inquiry">Inquire</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo" style="color:white;margin-bottom:12px;">
+          <div class="logo-icon">🪑</div><span>ForestHome</span>
+        </div>
+        <p>Professional furniture manufacturer since 2009. Exporting to 50+ countries.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Product Categories</h4>
+        <ul class="footer-links">
+          <li><a href="products.html?cat=living">Living Room</a></li>
+          <li><a href="products.html?cat=bedroom">Bedroom</a></li>
+          <li><a href="products.html?cat=dining">Dining Room</a></li>
+          <li><a href="products.html?cat=outdoor">Outdoor</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Info</h4>
+        <ul class="footer-contact">
+          <li>📍 Foshan, Guangdong, China</li>
+          <li>📞 +86 138-0000-0000</li>
+          <li>📧 info@foresthomefurniture.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2009-2026 ForestHome Furniture. All rights reserved.</span>
+      <div><a href="#">Privacy</a> · <a href="#">Terms</a> · <a href="#">Shipping</a></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+function toggleMenu() {
+  const nav = document.querySelector('.nav');
+  nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+}
+function filterProducts(cat, btn) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.product-card').forEach(card => {
+    if (cat === 'all' || card.dataset.cat === cat) {
+      card.style.display = '';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+}
+</script>
+</body>
+</html>
